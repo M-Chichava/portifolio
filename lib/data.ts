@@ -141,6 +141,19 @@ export const projects: Project[] = [
     url: 'https://m-chichava.github.io/moz-net-salary/',
   },
   {
+    id: 4,
+    title: 'Companhia Ulemba - Corporate Website',
+    description: {
+      en: 'Bilingual (PT/EN) corporate website for a Mozambican services, trading and logistics company. Light/dark mode, quote request form, live open/closed status, prerendered pages for SEO, and GDPR-style cookie consent with privacy and cookie policies.',
+      pt: 'Website corporativo bilingue (PT/EN) para uma empresa moçambicana de serviços, comércio e logística. Modo claro/escuro, formulário de pedido de cotação, estado aberto/fechado em tempo real, páginas pré-renderizadas para SEO e consentimento de cookies com políticas de privacidade e de cookies.',
+    },
+    image: '/assets/companhia-ulemba.png',
+    tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    category: 'web',
+    url: 'https://m-chichava.github.io/companhia-ulemba/',
+    github: 'https://github.com/M-Chichava/companhia-ulemba',
+  },
+  {
     id: 3,
     title: 'Restaurant Management System',
     description: {
