@@ -151,7 +151,6 @@ export const projects: Project[] = [
     tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     category: 'web',
     url: 'https://m-chichava.github.io/companhia-ulemba/',
-    github: 'https://github.com/M-Chichava/companhia-ulemba',
   },
   {
     id: 3,
